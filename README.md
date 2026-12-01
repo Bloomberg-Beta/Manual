@@ -48,7 +48,7 @@ We are an equal opportunity employer and celebrate inclusivity. We are committed
 
 Most roles at Bloomberg Beta last for a few years and then people go into a startup -- or start one. Our alumni have worked everywhere from [Opendoor](https://www.linkedin.com/in/danstrickland/), [Facebook](https://www.linkedin.com/in/catherinedong/), and [On Deck](https://www.linkedin.com/in/minnkim/), to working for [Elon Musk](https://www.linkedin.com/in/shivonzilis/), other [VCs](https://www.linkedin.com/in/morganpolotan/), and international [media conglomerates](https://www.linkedin.com/in/valentinazarya/), as well as executives at [early](https://www.linkedin.com/in/harold-e-penson/) [companies](https://www.linkedin.com/in/friederike-reuter/), and starting companies in areas like [cybersecurity](https://www.linkedin.com/in/harleysugarman/), [disability tech](https://www.linkedin.com/in/sydney-tiedt/), and [women's empowerment](https://www.linkedin.com/in/shainaconners/). 
 
-*(Thanks [Textio](https://textio.com/blog/how-to-craft-a-sincere-equal-opportunity-employer-statement/28880187459) for the inspiration on how to craft an equal opportunity statement.)*
+*(Thanks [Textio](https://textio.com/blog/how-to-craft-a-sincere-equal-opportunity-employer-statement) for the inspiration on how to craft an equal opportunity statement.)*
 
 ## License
 This manual is open sourced under a [Creative Commons license](https://creativecommons.org/licenses/by/4.0/deed.en).
