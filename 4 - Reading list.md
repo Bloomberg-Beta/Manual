@@ -4,8 +4,8 @@ The resources on this page cover a range of subjects we find useful to think abo
 
 ## Must-Reads
 
-* [Co-intelligence: Living and Working with AI](https://bookshop.org/p/books/co-intelligence-living-and-working-with-ai-ethan-mollick/20812081?ean=9780593716717) by Ethan Mollick (book). Shows how executives and others can use AI in practice.
-* [Malleable Software in the Age of AI](https://www.geoffreylitt.com/2023/03/25/llm-end-user-programming.html)  by Geoffrey Litt (blog). As companies compete to integrate AI into their products, everyone asks what's next. Geoffrey's article presents a vision for changes in software development.
+* [Co-Intelligence: Living and Working with AI](https://bookshop.org/p/books/co-intelligence-living-and-working-with-ai-ethan-mollick/20812081?ean=9780593716717) by Ethan Mollick (book). Shows how executives and others can use AI in practice.
+* [Malleable Software in the Age of LLMs](https://www.geoffreylitt.com/2023/03/25/llm-end-user-programming.html)  by Geoffrey Litt (blog). As companies compete to integrate AI into their products, everyone asks what's next. Geoffrey's article presents a vision for changes in software development.
 * [Brotopia: Breaking Up the Boys' Club of Silicon Valley](https://bookshop.org/p/books/brotopia-breaking-up-the-boys-club-of-silicon-valley-emily-chang/12083505?ean=9780525540175) by Emily Chang (book). We’re committed to making the startup world more diverse and inclusive. Emily’s powerful exposé of the hidden (and not-so-hidden) sexism in Silicon Valley examines how we got here and the ways we can move forward to build companies that reflect an open and inclusive world.
 * [Prediction Machines](https://bookshop.org/p/books/prediction-machines-updated-and-expanded-the-simple-economics-of-artificial-intelligence-ajay-agrawal/18058215?ean=9781647824679) by Ajay Agrawal, Joshua Gans, and Avi Goldfarb (book). From our friends at the University of Toronto, a simple framework from economics that (we think) is one of the smartest takes on business strategy in the age of AI.
 * [AI Superpowers: China, Silicon Valley, and the New World Order](https://bookshop.org/p/books/ai-superpowers-china-silicon-valley-and-the-new-world-order-kai-fu-lee/6960836) by Kai-Fu Lee (book). Experts predict AI will impact 60% of jobs in advanced economies. This book offers a perspective on AI's impending world-changing effects.
@@ -24,7 +24,7 @@ The resources on this page cover a range of subjects we find useful to think abo
 * [Myths about how VCs think](https://www.youtube.com/watch?v=VfaUG6OPLk0) (Roy Bahat — podcast on This Week in Startups)
 * [Cash Management Post-SVB](https://www.heavybit.com/press/key-banking-cash-management-steps-march-2023) (Heavybit — blog post)
 * [The Power Law](https://bookshop.org/p/books/the-power-law-venture-capital-and-the-making-of-the-new-future-sebastian-mallaby/16963670?ean=9780525559993) (Sebastian Mallaby — book)
-* [Venture Deals](https://bookshop.org/p/books/venture-deals-be-smarter-than-your-lawyer-and-venture-capitalist-brad-feld/7390385?ean=9781119594826) (Brad Feld — book)
+* [Venture Deals](https://bookshop.org/p/books/venture-deals-be-smarter-than-your-lawyer-and-venture-capitalist-brad-feld/7390385?ean=9781119594826) (Brad Feld and Jason Mendelson — book)
 
 
 ### On going to market
@@ -36,27 +36,27 @@ The resources on this page cover a range of subjects we find useful to think abo
 
 ### On practical aspects of building a company
 * [Instead of a Business Plan, write a Thesis Plan](https://also.roybahat.com/instead-of-a-business-plan-write-a-thesis-plan-6de9de59daaf) (Roy Bahat — article)
-* [The Heart of Innovation](https://bookshop.org/p/books/the-heart-of-innovation-a-field-guide-for-navigating-to-authentic-demand-matt-chanoff/19734789?ean=9781523005703&next=t) (Matt Chanoff, Merrick Furst, and Daniel Sabbah — book)
-* [Default Alive or Default Dead](http://www.paulgraham.com/aord.html) (Paul Graham — article)
+* [The Heart of Innovation](https://bookshop.org/p/books/the-heart-of-innovation-a-field-guide-for-navigating-to-authentic-demand-matt-chanoff/19734789?ean=9781523005703&next=t) (Matt Chanoff, Merrick Furst, Daniel Sabbah, and Mark Wegman — book)
+* [Default Alive or Default Dead?](http://www.paulgraham.com/aord.html) (Paul Graham — article)
 * [The Lean Startup](https://bookshop.org/p/books/the-lean-startup-how-today-s-entrepreneurs-use-continuous-innovation-to-create-radically-successful-businesses-eric-ries/9422262?ean=9780307887894) (Eric Ries — book)
 * [Growth is Optional](https://brianbalfour.com/essays/growth-is-optional) (Brian Balfour — article)
-* [SaaS Metrics – A Guide to Measuring and Improving what Matters](https://www.forentrepreneurs.com/saas-metrics-2/) (For Entrepreneurs — article)
+* [SaaS Metrics 2.0 – A Guide to Measuring and Improving what Matters](https://www.forentrepreneurs.com/saas-metrics-2/) (For Entrepreneurs — article)
 * [The Most Important Metrics to Assess the State of a SaaS Startup](https://www.saastr.com/saastr-podcast-113-dan-adika-founder-ceo-walkme-shares-the-most-important-metrics-to-assess-the-state-of-a-saas-startup/) (SaaStr — podcast)
 * [SaaS Financial Plan 2.0](https://christophjanz.blogspot.com/2016/03/saas-financial-plan-20.html) (The Angel VC — article with template)
-* [Stripe Atlas Guides](https://stripe.com/atlas/guides) (website)
-* [Zero To One](https://bookshop.org/p/books/zero-to-one-notes-on-startups-or-how-to-build-the-future-peter-thiel/9402001?ean=9780804139298) (Peter Thiel — book)
+* [Stripe Atlas Guides](https://stripe.com/guides/atlas-guides) (website)
+* [Zero To One](https://bookshop.org/p/books/zero-to-one-notes-on-startups-or-how-to-build-the-future-peter-thiel/9402001?ean=9780804139298) (Peter Thiel with Blake Masters — book)
 
 ### On hiring and company culture
-* [What’s the Most Difficult CEO Skill? Managing Your own Psychology](https://a16z.com/2011/03/31/whats-the-most-difficult-ceo-skill-managing-your-own-psychology/) (Ben Horowitz — article)
+* [What’s the Most Difficult CEO Skill? Managing Your Own Psychology](https://a16z.com/2011/03/31/whats-the-most-difficult-ceo-skill-managing-your-own-psychology/) (Ben Horowitz — article)
 * [The Hard Thing About Hard Things](https://bookshop.org/p/books/the-hard-thing-about-hard-things-building-a-business-when-there-are-no-easy-answers-ben-horowitz/6432758?ean=9780062273208) (Ben Horowitz — book, which includes the above article)
 * [Who Should a Startup Hire First?](https://medium.com/newco/who-should-a-startup-hire-first-c12b279814aa) (Roy Bahat — article)
-* [Creativity, Inc.](https://bookshop.org/p/books/creativity-inc-the-expanded-edition-overcoming-the-unseen-forces-that-stand-in-the-way-of-true-inspiration-amy-wallace/19439198) (Ed Catmull and Amy Wallace — book)
+* [Creativity, Inc.](https://bookshop.org/p/books/creativity-inc-the-expanded-edition-overcoming-the-unseen-forces-that-stand-in-the-way-of-true-inspiration-amy-wallace/19439198) (Ed Catmull with Amy Wallace — book)
 * [The Geek Way](https://bookshop.org/p/books/the-geek-way-the-radical-mindset-transforming-the-future-of-business-andrew-mcafee/17736562?ean=9780316436700) (Andrew McAfee — book)
 * [We Hire the Best, Just Like Everyone Else](https://blog.codinghorror.com/we-hire-the-best-just-like-everyone-else/) (Jeff Atwood — article)
 * [Do Things That Don't Scale](http://paulgraham.com/ds.html) (Paul Graham — article)
-* [Explore vs. Exploit](https://barryoreilly.com/2015/12/14/lean-pmo-explore-vs-exploit/) (Barry O’Reilly — article)
+* [Explore vs. Exploit](https://barryoreilly.com/explore/blog/lean-pmo-explore-vs-exploit/) (Barry O’Reilly — article)
 * [The Guerrilla Guide to Interviewing](https://www.joelonsoftware.com/2006/10/25/the-guerrilla-guide-to-interviewing-version-30/) (Joel Spolsky — article)
-* [Difficult Conversations](https://bookshop.org/p/books/difficult-conversations-how-to-discuss-what-matters-most-douglas-stone/11726324?ean=9780143137597) (Sheila Heen, Bruce Patton, Douglas Stone — book)
+* [Difficult Conversations](https://bookshop.org/p/books/difficult-conversations-how-to-discuss-what-matters-most-douglas-stone/11726324?ean=9780143137597) (Douglas Stone, Bruce Patton, and Sheila Heen — book)
 * [How to Hire](http://blog.samaltman.com/how-to-hire) (Sam Altman — article)
 * [Fortune Broadsheet](http://fortune.com/newsletter/broadsheet/) (newsletter)
 * [Unfinished Business](https://bookshop.org/p/books/unfinished-business-women-men-work-family-anne-marie-slaughter/11739552?ean=9780812984972) (Anne-Marie Slaughter — book)
@@ -68,7 +68,7 @@ The resources on this page cover a range of subjects we find useful to think abo
 * [The Current State of Machine Intelligence](https://medium.com/@shivon/the-current-state-of-machine-intelligence-f76c20db2fe1) (Shivon Zilis — article)
 * [The Second Machine Age](https://bookshop.org/p/books/the-second-machine-age-work-progress-and-prosperity-in-a-time-of-brilliant-technologies-erik-brynjolfsson/8451722?ean=9780393350647) (Erik Brynjolfsson and Andrew McAfee — book)
 * [Algorithms of Oppression](https://bookshop.org/p/books/algorithms-of-oppression-how-search-engines-reinforce-racism-safiya-umoja-noble/966821?ean=9781479837243) (Safiya Umoja Noble — book)
-* [ImportAI](https://jack-clark.net/) (Jack Clark — newsletter)
+* [Import AI](https://jack-clark.net/) (Jack Clark — newsletter)
 * [The Man Who Lied to His Laptop](https://bookshop.org/p/books/the-man-who-lied-to-his-laptop-what-we-can-learn-about-ourselves-from-our-machines-clifford-nass/16644013?ean=9781617230042) (Clifford Nass with Corina Yen — book)
 * [Robot & Frank](https://www.imdb.com/title/tt1990314/) (Jake Schreier — film)
 
@@ -91,7 +91,7 @@ The resources on this page cover a range of subjects we find useful to think abo
 * [The Once and Future Worker](https://bookshop.org/p/books/the-once-and-future-worker-a-vision-for-the-renewal-of-work-in-america-oren-cass/10798311?ean=9781641771047) (Oren Cass — book)
 * [Hijacked](https://bookshop.org/p/books/hijacked-how-neoliberalism-turned-the-work-ethic-against-workers-and-how-workers-can-take-it-back-elizabeth-anderson/19594757?ean=9781009275439) (Elizabeth Anderson — book)
 * [The job training myth](https://also.roybahat.com/the-job-training-myth-1302ce5b7f5) (Roy Bahat — article)
-* [The Age of Dignity](https://bookshop.org/p/books/the-age-of-dignity-preparing-for-the-elder-boom-in-a-changing-america-ai-jen-poo/7400570?ean=9781620970386) (Ai-jen Poo — book)
+* [The Age of Dignity](https://bookshop.org/p/books/the-age-of-dignity-preparing-for-the-elder-boom-in-a-changing-america-ai-jen-poo/7400570?ean=9781620970386) (Ai-jen Poo with Ariane Conrad — book)
 * [The future of work in Black America](https://www.mckinsey.com/featured-insights/future-of-work/the-future-of-work-in-black-america#) (Shelley Stewart et al. — article)
 * [Racing to Justice](https://bookshop.org/p/books/racing-to-justice-transforming-our-conceptions-of-self-and-other-to-build-an-inclusive-society-john-a-powell/19057790?ean=9780253017710) (john powell (capitalization intentional) — book)
 * [Deschooling Society](https://bookshop.org/p/books/deschooling-society-revised-ivan-illich/10309615?ean=9780714508795) (Ivan Illich — book)
@@ -99,7 +99,7 @@ The resources on this page cover a range of subjects we find useful to think abo
 * [Nice work if you can get out](https://www.economist.com/finance-and-economics/2014/04/22/nice-work-if-you-can-get-out) (Economist — article)
 * [The Fading American Dream](https://www.nber.org/papers/w22910) (Raj Chetty et al. — paper)
 * [Concrete Economics](https://bookshop.org/p/books/concrete-economics-the-hamilton-approach-to-economic-growth-and-policy-stephen-s-cohen/10608749?ean=9781422189818) (Stephen Cohen and Bradford DeLong — book)
-* [Raising the Floor](https://bookshop.org/p/books/raising-the-floor-how-a-universal-basic-income-can-renew-our-economy-and-rebuild-the-american-dream-andy-stern/7341317?ean=9781610396257) (Andy Stern — book)
+* [Raising the Floor](https://bookshop.org/p/books/raising-the-floor-how-a-universal-basic-income-can-renew-our-economy-and-rebuild-the-american-dream-andy-stern/7341317?ean=9781610396257) (Andy Stern with Lee Kravitz — book)
 * [Jump-Starting America: How Breakthrough Science Can Revive Economic Growth and the American Dream](https://bookshop.org/p/books/jump-starting-america-how-breakthrough-science-can-revive-economic-growth-and-the-american-dream-simon-johnson/18831522?ean=9781541762480) (Jonathan Gruber and Simon Johnson — book)
 * [Shift Commission on Work, Workers, and Technology — Report of Findings](https://docsend.com/view/4wizcjb) (write-up on a project Bloomberg led with New America, includes a bibliography)
 * [Future of Work in California](https://www.labor.ca.gov/wp-content/uploads/sites/338/2021/02/ca-future-of-work-report.pdf) (Recommendations from the Governor's commission on work in California where Roy Bahat served as a member, about creating widespread participation in prosperity)
