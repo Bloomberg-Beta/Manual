@@ -38,7 +38,7 @@ What are our criteria for selecting an investment? Investments we want to make g
 
 ##### Product and market
 + Someone else already tried -- good sign!
-+ Clear initial target market, surprisingly narrow, and high on the [gradient of influence](https://also.roybahat.com/picking-your-first-customers-the-gradient-of-influence-47858b90adfd?gi=69834aa51ef2)
++ Clear initial target market, surprisingly narrow, and high on the [gradient of influence](https://also.roybahat.com/picking-your-first-customers-the-gradient-of-influence-47858b90adfd)
 + Clear single metric to focus on now (often engagement or satisfaction)
 + Ignoring the business fashions of the moment
 + Ability to create a #1 service in its market (e.g., network effects, customer lock-in)
