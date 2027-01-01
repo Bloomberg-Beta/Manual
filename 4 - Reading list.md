@@ -5,7 +5,7 @@ The resources on this page cover a range of subjects we find useful to think abo
 ## Must-Reads
 
 * [Co-Intelligence: Living and Working with AI](https://bookshop.org/p/books/co-intelligence-living-and-working-with-ai-ethan-mollick/20812081?ean=9780593716717) by Ethan Mollick (book). Shows how executives and others can use AI in practice.
-* [Malleable Software in the Age of LLMs](https://www.geoffreylitt.com/2023/03/25/llm-end-user-programming.html)  by Geoffrey Litt (blog). As companies compete to integrate AI into their products, everyone asks what's next. Geoffrey's article presents a vision for changes in software development.
+* [Malleable Software in the Age of LLMs](https://www.geoffreylitt.com/2023/03/25/llm-end-user-programming.html) by Geoffrey Litt (blog). As companies compete to integrate AI into their products, everyone asks what's next. Geoffrey's article presents a vision for changes in software development.
 * [Brotopia: Breaking Up the Boys' Club of Silicon Valley](https://bookshop.org/p/books/brotopia-breaking-up-the-boys-club-of-silicon-valley-emily-chang/12083505?ean=9780525540175) by Emily Chang (book). We’re committed to making the startup world more diverse and inclusive. Emily’s powerful exposé of the hidden (and not-so-hidden) sexism in Silicon Valley examines how we got here and the ways we can move forward to build companies that reflect an open and inclusive world.
 * [Prediction Machines](https://bookshop.org/p/books/prediction-machines-updated-and-expanded-the-simple-economics-of-artificial-intelligence-ajay-agrawal/18058215?ean=9781647824679) by Ajay Agrawal, Joshua Gans, and Avi Goldfarb (book). From our friends at the University of Toronto, a simple framework from economics that (we think) is one of the smartest takes on business strategy in the age of AI.
 * [AI Superpowers: China, Silicon Valley, and the New World Order](https://bookshop.org/p/books/ai-superpowers-china-silicon-valley-and-the-new-world-order-kai-fu-lee/6960836) by Kai-Fu Lee (book). Experts predict AI will impact 60% of jobs in advanced economies. This book offers a perspective on AI's impending world-changing effects.
@@ -75,12 +75,12 @@ The resources on this page cover a range of subjects we find useful to think abo
 ### On keeping up with the technology industry
 * [Fully Charged](https://www.bloomberg.com/technology) (Bloomberg — newsletter)
 * [Stratechery](https://stratechery.com/) (Ben Thompson — blog)
-* [The Information](https://www.theinformation.com/newsletter) (newsletter)
+* [The Information](https://www.theinformation.com/newsletters) (newsletter)
 
 ### On the history of technology; technology and the public interest
 * [Troublemakers: Silicon Valley’s Coming of Age](https://bookshop.org/p/books/troublemakers-silicon-valley-s-coming-of-age-leslie-berlin/7060904?ean=9781451651515) (Leslie Berlin — book)
 * [Hackers](https://bookshop.org/p/books/hackers-steven-levy/7862626?ean=9781449388393) (Steven Levy — book)
-* [Technological Elites, the Meritocracy, and Post-Racial Myths in Silicon Valley](https://escholarship.org/uc/item/7z3629nh) (Safiya Umoja Noble and Sarah Roberts — article)
+* [Technological Elites, the Meritocracy, and Postracial Myths in Silicon Valley](https://escholarship.org/uc/item/7z3629nh) (Safiya Umoja Noble and Sarah Roberts — article)
 * [Founders at Work: Stories of Startups' Early Days](https://bookshop.org/p/books/founders-at-work-stories-of-startups-early-days-jessica-livingston/7456731?ean=9781430210788) (Jessica Livingston — book)
 * [The Innovator's Dilemma](https://bookshop.org/p/books/the-innovator-s-dilemma-when-new-technologies-cause-great-firms-to-fail-clayton-m-christensen/15277786?ean=9781633691780) (Clayton Christensen — book)
 
@@ -92,7 +92,7 @@ The resources on this page cover a range of subjects we find useful to think abo
 * [Hijacked](https://bookshop.org/p/books/hijacked-how-neoliberalism-turned-the-work-ethic-against-workers-and-how-workers-can-take-it-back-elizabeth-anderson/19594757?ean=9781009275439) (Elizabeth Anderson — book)
 * [The job training myth](https://also.roybahat.com/the-job-training-myth-1302ce5b7f5) (Roy Bahat — article)
 * [The Age of Dignity](https://bookshop.org/p/books/the-age-of-dignity-preparing-for-the-elder-boom-in-a-changing-america-ai-jen-poo/7400570?ean=9781620970386) (Ai-jen Poo with Ariane Conrad — book)
-* [The future of work in Black America](https://www.mckinsey.com/featured-insights/future-of-work/the-future-of-work-in-black-america#) (Shelley Stewart et al. — article)
+* [The future of work in Black America](https://www.mckinsey.com/featured-insights/future-of-work/the-future-of-work-in-black-america#) (Kelemwork Cook, Duwain Pinder, Shelley Stewart III, Amaka Uchegbu, and Jason Wright — article)
 * [Racing to Justice](https://bookshop.org/p/books/racing-to-justice-transforming-our-conceptions-of-self-and-other-to-build-an-inclusive-society-john-a-powell/19057790?ean=9780253017710) (john powell (capitalization intentional) — book)
 * [Deschooling Society](https://bookshop.org/p/books/deschooling-society-revised-ivan-illich/10309615?ean=9780714508795) (Ivan Illich — book)
 * [Bullshit Jobs](https://bookshop.org/p/books/bullshit-jobs-a-theory-david-graeber/6692761?ean=9781501143335) (David Graeber — book)
@@ -105,6 +105,6 @@ The resources on this page cover a range of subjects we find useful to think abo
 * [Future of Work in California](https://www.labor.ca.gov/wp-content/uploads/sites/338/2021/02/ca-future-of-work-report.pdf) (Recommendations from the Governor's commission on work in California where Roy Bahat served as a member, about creating widespread participation in prosperity)
 
 ### On Bloomberg Beta's partners
-* [This Is Not Advice Podcast](https://open.spotify.com/show/4hFa9BRH3NyGMNEiAsqUt7?si=844254989bb54127) (Roy Bahat – Roy’s podcast about how successful people actually do their jobs)
+* [This Is Not Advice Podcast](https://open.spotify.com/show/4hFa9BRH3NyGMNEiAsqUt7) (Roy Bahat — Roy’s podcast about how successful people actually do their jobs)
 * [Not quite a newsletter](https://roybahat.us3.list-manage.com/subscribe?u=3363c1a2867cfc4e7e8619f51&id=efdffdf9e5) (Roy Bahat — things Roy writes, says, and kicks around in his head once every few weeks)
 * [How can we build a win-win society?](https://www.youtube.com/watch?v=u8lS1aDjvkc) (Roy Bahat — podcast guest on The Realignment)

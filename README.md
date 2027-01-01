@@ -24,8 +24,6 @@ Roy Bahat — [X](https://twitter.com/roybahat) // [Bluesky](https://bsky.app/pr
 
 Angela Martin — [X](https://twitter.com/angkmartin) // [Bluesky](https://bsky.app/profile/angela-martin.bsky.social) // [LinkedIn](https://www.linkedin.com/in/martinangela/) 
 
-Lori Berenberg — [X](https://twitter.com/loriberenberg) // [Bluesky](https://bsky.app/profile/loriberenberg.bsky.social) // [LinkedIn](https://www.linkedin.com/in/loriberenberg/)
-
 Julianne Fables — [X](https://twitter.com/jafables) // [LinkedIn](https://www.linkedin.com/in/juliannefables/)
 
 Beth Kroman — [LinkedIn](https://www.linkedin.com/in/beth-kroman/)
