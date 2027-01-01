@@ -70,7 +70,7 @@ What are our criteria for selecting an investment? Investments we want to make g
 + In North America, though [geography still matters](https://github.com/Bloomberg-Beta/Manual/blob/main/1%20-%20Manual.md#geography)
 
 ##### Product and market
-+ "Makes business work better," without being in financial services
++ "Makes business work better," without being a financial services company that intends to compete with Bloomberg clients
 + We have judgment to identify a winner in the relevant market (i.e., a fit with one of our [stated investment areas](https://github.com/Bloomberg-Beta/Manual/blob/main/1%20-%20Manual.md#themes)) -- and enough confidence in our judgment that, when things go sideways (as they inevitably do in startups) we'll remain devoted investors
 + Unlikely to compete directly with our other portfolio companies (and verified, if in doubt, by the founder(s) in question)
 
